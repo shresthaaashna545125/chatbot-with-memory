@@ -1,0 +1,20 @@
+[project]
+name = "chatbot-with-memory"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "shresthaaashna545125", email = "shresthaaashna545125@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+chatbot-with-memory = "chatbot_with_memory:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
