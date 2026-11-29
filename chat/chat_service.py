@@ -30,4 +30,4 @@ class ChatService:
 
         self.conversation.add_message("assistant", response_text)
 
-        return response_text
+        return self.conversation
